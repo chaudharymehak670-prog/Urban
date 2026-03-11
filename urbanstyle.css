@@ -1,0 +1,131 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Quicksand:wght@300..700&family=Satisfy&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+.inner {
+    width: 90%;
+    margin: 0 auto;
+}
+html{
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight:100;
+  font-style: normal;
+  font-variation-settings:"wdth" 100; 
+    
+}
+p {
+    font-size: 1.0rem;
+}
+.btn {
+    width: 140px;
+    height: 50px;
+    color: aliceblue;
+    background-color: #07456e;
+    border: none;
+    padding: 15px;
+}
+/* page1 */
+.container1 {
+    width: 100%;
+    height: 100vh;
+    background-image: url(./imagefile/image1.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+
+.heading1 h1{
+    width: 28%;
+    float: left;
+    /* background-color: rgb(216, 129, 15); */
+    margin: 2%;
+}
+.head{
+    width: 35%;
+    float: right;
+    /* background-color: #07456e; */
+    margin: 3%;
+}
+.head li{
+    float: left;
+    list-style-type: none;
+    padding-left: 32px;
+}
+.heading1 h1 span {
+    color: #3498db;
+}
+.box1{
+    width: 50%;
+    position: relative;
+    top: 30vh;
+    margin: 0 auto;
+    text-align: center;
+}
+.box1 h1,p, .btn{
+    padding-bottom: 20px;
+}
+/* page2 here */
+.left{
+    width: 30%;
+    /* background-color: #3498db; */
+    float: left;
+    padding-top: 20px;
+
+}
+.left img{
+    border-radius: 100%;
+}
+.right{
+    width: 70%;
+    /* background-color: green; */
+    float: left;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+/* third section here */
+.thirdpage{
+    background-color: #07456e;
+    padding-top: 40px;
+}
+.third-left{
+    width: 70%;
+    float: left;
+}
+.third-right img{
+    border-radius: 100%;
+    padding-left: 20px;
+}
+.third-left .btn{
+    background-color: aliceblue;
+    color: #07456e;
+}
+/* fourth page */
+.fourth h1 {
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+.fourth .photo {
+    width: 30%;
+    /* height: 80vh; */
+    margin-left: 2%;
+    float: left;
+    text-align: center;
+}
+.fourth .photo img {
+    border-radius: 100%;
+}
+footer h5 {
+    height: 10vh;
+    text-align: center;
+    padding-top: 40px;
+}

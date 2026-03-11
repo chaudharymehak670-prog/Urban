@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+.inner {
+    width: 90%;
+    margin: 0 auto;
+}
+p {
+    font-size: 1.0rem;
+}
+/* Header section here */
+.container1 {
+    width: 100%;
+    height: 100vh;
+    background-image: url(./imagefile/image1.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+nav{
+    padding: 10px;
+    /* background-color: #07456e; */
+}
+.heading1{
+    background-color: #3498db;
+}
+.heading1 h1 span {
+    color: #3498db;
+
+}
+.heading1 h1 {
+    width: 40%;
+    height: 50px;
+    float: left;
+    color: rgb(231, 236, 240);
+}
+nav ul{
+    width: 50%;
+    height: 50px;
+    float: right; 
+    
+}
+nav ul li {
+    float: left;
+    margin-left: 40px;
+    list-style-type: none;
+    color: white;
+    text-align: right;
+    /* background-color: aquamarine; */
+}
+.head {
+    width: 40%;
+    /* height: 50px; */
+    color: blueviolet;
+    float: right;
+    margin: 2%;
+    line-height: 10px;
+    padding-left:70px ;
+    /* background-color: #3498db; */
+    text-align: right;
+}
+.box1 {
+    width: 50%;
+    margin: 0 auto;
+    margin-top: 30vh;
+}
+.box1 h1 {
+    text-align: center;
+    color: aliceblue;
+}
+.box1 p {
+    text-align: center;
+    color: aliceblue;
+    display: block;
+}
+.btn {
+    width: 140px;
+    height: 50px;
+    color: aliceblue;
+    background-color: #07456e;
+    border: none;
+    margin: 0 auto;
+    margin-top: 30px;
+    display: block;
+}
+/* page 1end here *
+/* page2 start */
+/* .page2 {
+    /* height: 90vh; */
+/* } */ 
+.left img {
+    width: 20%;
+    height: 30%;
+    border-radius: 100%;
+    margin: 20px;
+    float: left;
+    margin-top: 50px;
+
+}
+.right {
+    width: 70%;
+    /* height: 50vh; */
+    margin-top: 30px;
+    margin-right: 20px;
+    float: right;
+}
+.right h1 {
+    text-align: left;
+}
+.right p {
+    text-align: justify;
+}
+.right .btn {
+    margin: 0;
+    /* margin-top: 10px; */
+}
+/* second page end */
+/* third page start */
+.thirdpage {
+    width: 100%;
+    background-color: #07456e;
+}
+.third-left {
+    width: 50%;
+    float: left;
+    padding-top: 60px;
+}
+.third-left h1 {
+    text-align: left;
+    color: aliceblue;
+    margin-bottom: 10px;
+}
+.third-left p {
+    text-align: justify;
+    color: aliceblue;
+}
+.third-left button {
+    color: #07456e;
+    background-color: white;
+    margin: 0;
+    margin-bottom: 10px;
+}
+.third-right {
+    width: 30%;
+    float: right;
+    padding: 20px;
+    height: inherit;
+}
+.third-right img {
+    margin-top: 40px;
+    width: 100%;
+    border-radius: 100%;
+}
+/* third page end  */
+/* fourth page start  */
+/* .fourth {
+    width: 100%;
+    height: 100vh;
+} */
+.fourth h1 {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+.fourth .photo {
+    width: 30%;
+    /* height: 80vh; */
+    margin-left: 2%;
+    float: left;
+    text-align: center;
+}
+.fourth .photo img {
+    border-radius: 100%;
+    margin: 0 auto;
+}
+.fourth button {
+    margin-top: 20px;
+}
+/* Footer here */
+footer h5 {
+    height: 10vh;
+    text-align: center;
+     
+}
